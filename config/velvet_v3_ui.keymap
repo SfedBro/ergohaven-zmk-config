@@ -219,8 +219,8 @@
             bindings = <
 &kp ESC    &kp Q    &kp W    &kp E    &kp R    &kp T    &kp Y    &kp U    &kp I    &kp O    &kp P    &kp BSPC
 &kp LSHFT    &kp A    &kp S    &kp D    &kp F    &kp G    &kp H    &kp J    &kp K    &kp L    &kp SQT    &kp ENTER
-&kp TAB    &kp Z    &kp X    &kp C    &kp V    &kp B    &kp N    &kp M    &kp COMMA    &kp DOT    &kp AT    &kp RSHFT
-                  &kp LGUI &comma_dot &kp LALT &kp SPACE &mo_f16 L_NAV  &kp ENTER &kp RCTRL &none &comma_dot &none
+&kp LCTRL    &kp Z    &kp X    &kp C    &kp V    &kp B    &kp N    &kp M    &kp COMMA    &kp DOT    &kp AT    &kp RSHFT
+                  &kp LGUI &kp TAB &kp LALT &kp SPACE &mo_f16 L_NAV  &kp ENTER &kp RCTRL &none &comma_dot &none
             >;
         };
 
